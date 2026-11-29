@@ -46,6 +46,7 @@ def fetch(url: str, *, attempts: int = 4, timeout: int = 120) -> bytes:
                 "Accept": "*/*",
                 "Accept-Encoding": "identity",
                 "Cache-Control": "no-cache",
+                "Cache-Control": "no-cache",
             },
         )
         try:
@@ -78,7 +79,7 @@ def parse_build(html: str) -> dict[str, str]:
         return match.group(1)
 
     return {
-        "productVersion": required(r'productVersion\s*:\s*["\']([0-9]+(?:\.[0-9]+)+)["\']', "productVersion"),
+        "productVersion": required(r'productVersion\s*:\s*["\']([^"\']+)["\']', "productVersion"),
         "loader": required(r'loaderUrl\s*=\s*buildUrl\s*\+\s*["\']/([^"\']+\.loader\.js)["\']', "loaderUrl"),
         "data": required(r'dataUrl\s*:\s*buildUrl\s*\+\s*["\']/([^"\']+)["\']', "dataUrl"),
         "framework": required(r'frameworkUrl\s*:\s*buildUrl\s*\+\s*["\']/([^"\']+)["\']', "frameworkUrl"),
