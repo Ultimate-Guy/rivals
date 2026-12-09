@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "productVersion": "16z92496480",
-  "streamingAssetsVersion": "aa16z92496480",
+  "productVersion": "16z92767776",
+  "streamingAssetsVersion": "aa16z92767776",
   "source": "https://veck.io/",
   "files": {
     "Build/32d0af3ccb7bc08660c96dca80a494d9.framework.js": {
@@ -9,70 +9,70 @@
       "size": 459269,
       "source": "https://veck.io/Build/32d0af3ccb7bc08660c96dca80a494d9.framework.js.br"
     },
+    "Build/3664a3669326cb90069720902affe9b6.data": {
+      "sha256": "6a2b55b3086864fbdcff0a27428876cbf58e15656eaddafea72620f42868a8c4",
+      "size": 12436026,
+      "source": "https://veck.io/Build/3664a3669326cb90069720902affe9b6.data.br"
+    },
     "Build/d05601b25645f860937198e6af5188dd.loader.js": {
       "sha256": "6c4af35bdf573f655e7ac062e743c8aba7f2e779d926687e9bb515636c9a10e6",
       "size": 26982,
       "source": "https://veck.io/Build/d05601b25645f860937198e6af5188dd.loader.js"
-    },
-    "Build/d5105f3b5974198adbfa62964aea70a6.data": {
-      "sha256": "a2055107597d80e583993a8fc1326fc221eb04e1b347d0a0f652da52d9a6e5eb",
-      "size": 12436026,
-      "source": "https://veck.io/Build/d5105f3b5974198adbfa62964aea70a6.data.br"
     },
     "Build/fa777d1a9462a31da67a3ed72d49c23f.wasm": {
       "sha256": "a44dc805dfddd32470a6e53df0470b70580c99947dc8e4b493349b76e8468cf2",
       "size": 26361888,
       "source": "https://veck.io/Build/fa777d1a9462a31da67a3ed72d49c23f.wasm.br"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_adventure_cb6f71caf76c0a79453fed86b67c2390.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_adventure_cb6f71caf76c0a79453fed86b67c2390.bundle": {
       "sha256": "e94088785357704aba98b05562115de78068053318d098c4ed62c3e29f5e01bb",
       "size": 1346,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_adventure_cb6f71caf76c0a79453fed86b67c2390.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_adventure_cb6f71caf76c0a79453fed86b67c2390.bundle"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_gem_bcf294b87841540d50b71a99e1c28236.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_gem_bcf294b87841540d50b71a99e1c28236.bundle": {
       "sha256": "fbb496427edb77cd726e74a6cbd63e41737433f09d3bc63bcf79e061a71ec8fc",
       "size": 8196,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_gem_bcf294b87841540d50b71a99e1c28236.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_gem_bcf294b87841540d50b71a99e1c28236.bundle"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_leaderboardpanel_99a1a74167ec60e70072c5d06e5b117a.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_leaderboardpanel_99a1a74167ec60e70072c5d06e5b117a.bundle": {
       "sha256": "46c503dbe228c6a87a7bfadb29ab169a8c59ce0a896f59209c9a8588facb9949",
       "size": 194912,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_leaderboardpanel_99a1a74167ec60e70072c5d06e5b117a.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_leaderboardpanel_99a1a74167ec60e70072c5d06e5b117a.bundle"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_matchmakepanel_801bce7012cadcbac141c704b69d2f60.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_matchmakepanel_801bce7012cadcbac141c704b69d2f60.bundle": {
       "sha256": "1cf66d6e5006957d844e60c06309ebdcfffacb3a6f8b1498b2e4beb237aa3432",
       "size": 209956,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_matchmakepanel_801bce7012cadcbac141c704b69d2f60.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_matchmakepanel_801bce7012cadcbac141c704b69d2f60.bundle"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_missions_8ad7d1b07fb40f8a01a07e66856f1cb9.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_missions_8ad7d1b07fb40f8a01a07e66856f1cb9.bundle": {
       "sha256": "bfb39ed5b1794ec49af05cdcc6953f94a313505f71340742cb8796d30dd75e6a",
       "size": 3782,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_missions_8ad7d1b07fb40f8a01a07e66856f1cb9.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_missions_8ad7d1b07fb40f8a01a07e66856f1cb9.bundle"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_nvtefrendspanel_d0fdcb8f7d2ca2aa7e6cac160b0ad0c8.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_nvtefrendspanel_d0fdcb8f7d2ca2aa7e6cac160b0ad0c8.bundle": {
       "sha256": "0a6dfa366da9045810850b84a78eb015582c54a9ca5de70343ec539193594d16",
       "size": 155673,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_nvtefrendspanel_d0fdcb8f7d2ca2aa7e6cac160b0ad0c8.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_nvtefrendspanel_d0fdcb8f7d2ca2aa7e6cac160b0ad0c8.bundle"
     },
-    "StreamingAssets/aa16z92496480/WebGL/local_assets_playwthfrendspanel_a0057451ed8c807cb9c09f0a7ed9092e.bundle": {
+    "StreamingAssets/aa16z92767776/WebGL/local_assets_playwthfrendspanel_a0057451ed8c807cb9c09f0a7ed9092e.bundle": {
       "sha256": "2ae6250ec25fc2ebfd31185ce28e7111d60dabcebc9f055304c4bddd4160e95b",
       "size": 184471,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/WebGL/local_assets_playwthfrendspanel_a0057451ed8c807cb9c09f0a7ed9092e.bundle"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/WebGL/local_assets_playwthfrendspanel_a0057451ed8c807cb9c09f0a7ed9092e.bundle"
     },
-    "StreamingAssets/aa16z92496480/catalog.bin": {
-      "sha256": "5bf5d7ec22e1e282489d594033bd66904828c6f78899c025fc58be1a9dcbea8f",
+    "StreamingAssets/aa16z92767776/catalog.bin": {
+      "sha256": "153afc3ec6f9ab88f0e4c7ff6581ae89bd7ba3e8c31dfccb189ad5a8c96f5beb",
       "size": 975782,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/catalog.bin"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/catalog.bin"
     },
-    "StreamingAssets/aa16z92496480/catalog.hash": {
-      "sha256": "2b1499de47c3d9388ad6e2e6d457a0da4cb5b39678ef63b6c1c4df7bcaf8e3dc",
+    "StreamingAssets/aa16z92767776/catalog.hash": {
+      "sha256": "18cc92e3f2a91f772848998c677d54746e2995196f199efbbe8eaf6f65828d2b",
       "size": 32,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/catalog.hash"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/catalog.hash"
     },
-    "StreamingAssets/aa16z92496480/settings.json": {
-      "sha256": "69862368bc9c58ae2db85b65a5bfc7138f44788f633a259a50209211a39575dc",
+    "StreamingAssets/aa16z92767776/settings.json": {
+      "sha256": "b25aa29f0dbd88b6e4b00e4da2a0388691dc3f35fa7208b8eddc211f50af551c",
       "size": 850,
-      "source": "https://veck.io/StreamingAssets/aa16z92496480/settings.json"
+      "source": "https://veck.io/StreamingAssets/aa16z92767776/settings.json"
     },
     "bg-v2.webp": {
       "sha256": "39a13753e7e2e825b64504236c60af4a12f900a0c579f2e9212ddf7a65b6d37f",
